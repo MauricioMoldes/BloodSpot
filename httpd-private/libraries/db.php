@@ -96,7 +96,7 @@
   function db_get_data($dbhandle, $data, $gene) {
 
     $table_name = db_sanitize_table_name($data);
-    $table_name_valid = db_validate_table_name($dbhandle, $table_name);
+    $table_name_valid = db_is_registered_dataset($dbhandle, $table_name);
 
     if (!$table_name_valid) {
       return array(); 
@@ -155,6 +155,22 @@
     }
     
     return db_query($stmt)->fetch_all(MYSQLI_ASSOC);
+  }
+
+
+  // Table names cannot be bound as parameters, so this decides which tables the
+  // data endpoint may read: only datasets registered in the `dataset` table
+  // (exact, case-sensitive match).
+  function db_is_registered_dataset($dbhandle, $table_name) {
+    $stmt = mysqli_prepare($dbhandle, "SELECT dataset_name FROM dataset WHERE dataset_name=?");
+    $stmt->bind_param("s", $table_name);
+    $rows = db_query($stmt)->fetch_all(MYSQLI_ASSOC);
+    foreach ($rows as $row) {
+      if ($row["dataset_name"] === $table_name) {
+        return true;
+      }
+    }
+    return false;
   }
 
 ?>
