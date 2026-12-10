@@ -16,7 +16,7 @@
    ]
  }  ]
  } , { "name":" " , "size":2 , "children":[ { "name":" " , "size":2 , "children":[{"name":"Normal","size":10}
-   ,{"name":"nan","size":10}
+   ,{"name":"Unclassified","size":10}
    ,{"name":"Other","size":10}
    ,{"name":"8","size":10}
    ,{"name":"Trisomy 8","size":10}

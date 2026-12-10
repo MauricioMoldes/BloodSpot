@@ -14,7 +14,7 @@ Human AML cells are from:
 <tr><td>t(8;21)</td><td> AML with t(8;21) </td></tr>
 <tr><td>t(11q23)/MLL</td><td> AML with t(11q23)/MLL </td></tr>
 <tr><td>MDS</td><td> MDS </td></tr>
-<tr><td>nan</td><td> AML with no karyotype information </td></tr>
+<tr><td>Unclassified</td><td> AML with no karyotype information </td></tr>
 <tr><td>Trisomy 8</td><td> AML with Trisomy 8 </td></tr>
 <tr><td>del(5q)</td><td> AML with del(5q) </td></tr>
 <tr><td>del(7q)/7q-</td><td> AML with del(7q)/7q- </td></tr>
