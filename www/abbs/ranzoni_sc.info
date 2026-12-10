@@ -1,0 +1,103 @@
+Human foetal liver and bone marrow haematopoiesis (17-22 post-conception weeks), single-cell RNA-seq (Smart-seq2), cell groups as annotated by the authors. Values: log2(1+x) of depth-normalised counts. From <a href="https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-9067" target="_blank">E-MTAB-9067</a> (Ranzoni et al., Cell Stem Cell 2021)
+<table>
+<thead>
+  <tr>
+    <th>Abbreviation</th>
+    <th>name</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>Endothelial cells</td>
+    <td>Endothelial cells</td>
+  </tr>
+  <tr>
+    <td>Monocytes 1</td>
+    <td>Monocytes 1</td>
+  </tr>
+  <tr>
+    <td>Erythroid cells</td>
+    <td>Erythroid cells</td>
+  </tr>
+  <tr>
+    <td>CD4+ Monocytes</td>
+    <td>CD4+ Monocytes</td>
+  </tr>
+  <tr>
+    <td>pDCs</td>
+    <td>Plasmacytoid dendritic cells</td>
+  </tr>
+  <tr>
+    <td>pDCs-Cycle</td>
+    <td>pDCs, cycling</td>
+  </tr>
+  <tr>
+    <td>Mature B cells</td>
+    <td>Mature B cells</td>
+  </tr>
+  <tr>
+    <td>Pre-B cells</td>
+    <td>Pre-B cells</td>
+  </tr>
+  <tr>
+    <td>Pro-B cells</td>
+    <td>Pro-B cells</td>
+  </tr>
+  <tr>
+    <td>Monocytes 2</td>
+    <td>Monocytes 2</td>
+  </tr>
+  <tr>
+    <td>NK cells</td>
+    <td>NK cells</td>
+  </tr>
+  <tr>
+    <td>Mast cells</td>
+    <td>Mast cells</td>
+  </tr>
+  <tr>
+    <td>Megakaryocytes</td>
+    <td>Megakaryocytes</td>
+  </tr>
+  <tr>
+    <td>Unspecified</td>
+    <td>Unspecified</td>
+  </tr>
+  <tr>
+    <td>Granulocytes 3</td>
+    <td>Granulocytes 3</td>
+  </tr>
+  <tr>
+    <td>GPs</td>
+    <td>Granulocyte progenitors</td>
+  </tr>
+  <tr>
+    <td>Granulocytes 1</td>
+    <td>Granulocytes 1</td>
+  </tr>
+  <tr>
+    <td>Granulocytes 2</td>
+    <td>Granulocytes 2</td>
+  </tr>
+  <tr>
+    <td>MEMPs</td>
+    <td>Megakaryocyte-erythroid-mast cell progenitors</td>
+  </tr>
+  <tr>
+    <td>MEMPs-Cycle</td>
+    <td>MEMPs, cycling</td>
+  </tr>
+  <tr>
+    <td>LMPs</td>
+    <td>Lympho-myeloid progenitors</td>
+  </tr>
+  <tr>
+    <td>HSC-MPPs</td>
+    <td>Haematopoietic stem cells / multipotent progenitors</td>
+  </tr>
+  <tr>
+    <td>HSC-MPPs-Cycle</td>
+    <td>HSC/MPPs, cycling</td>
+  </tr>
+</tbody>
+</table>

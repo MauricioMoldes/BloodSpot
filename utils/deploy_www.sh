@@ -1,6 +1,6 @@
 #!/bin/sh
 # deploy_www.sh -- copy code from the dev repo to the copy Apache serves.
-# Never touches: httpd-private/libraries/db.php (local credentials), www/surv/ (extracted plots), httpd-private/db-init/ (dumps).
+# Never touches: httpd-private/libraries/config.local.php (local credentials, not in git), www/surv/ (extracted plots), httpd-private/db-init/ (dumps).
 # Usage: sudo sh deploy_www.sh        dry run, lists what would change
 #        sudo sh deploy_www.sh go     copies the files
 DEV="/mnt/mauricio/bloodspot/bloodspot_v3.1"
@@ -25,7 +25,7 @@ sync_dir() { # name, extra rsync excludes
 }
 
 sync_dir www --exclude=/surv/
-sync_dir httpd-private --exclude=/db-init/ --exclude=/libraries/db.php
+sync_dir httpd-private --exclude=/db-init/
 
 if [ -z "$MODE" ]; then
     echo "Deployed. Hard-refresh the browser (Ctrl+Shift+R)."
